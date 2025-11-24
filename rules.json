@@ -1,0 +1,122 @@
+[
+    {
+        "issue": "login issue - incorrect password",
+        "keywords": ["wrong password", "incorrect password", "password not working"],
+        "solution": "It seems you're entering an incorrect password. Please try resetting it using the 'Forgot Password' option. Make sure Caps Lock is off.",
+        "escalate": false
+    },
+    {
+        "issue": "login issue - forgot password",
+        "keywords": ["forgot password", "reset password", "password reset link"],
+        "solution": "No problem! Click on the 'Forgot Password' option on the login screen. You will receive a reset link on your registered email or phone number.",
+        "escalate": false
+    },
+    {
+        "issue": "login issue - otp not received",
+        "keywords": ["otp", "no otp", "otp not received", "code not received", "verification code"],
+        "solution": "If you haven't received the OTP, please wait for 2 minutes and check your spam/promotions folder. Also ensure your mobile network has proper connectivity.",
+        "escalate": false
+    },
+    {
+        "issue": "login issue - account locked",
+        "keywords": ["account locked", "too many attempts", "locked out"],
+        "solution": "Your account may be locked due to multiple incorrect attempts. Please wait 15 minutes and try again, or reset your password.",
+        "escalate": false
+    },
+
+    {
+        "issue": "payment issue - failed payment",
+        "keywords": ["payment failed", "transaction failed", "failed payment"],
+        "solution": "A failed payment usually happens due to network or bank downtime. If the amount was deducted, it will be refunded automatically within 2–4 working days.",
+        "escalate": false
+    },
+    {
+        "issue": "payment issue - refund status",
+        "keywords": ["refund", "refund status", "money not received", "refund pending"],
+        "solution": "Refunds typically take 2–7 working days depending on your bank. You can also track your refund status in the 'Payments' section of your account.",
+        "escalate": false
+    },
+    {
+        "issue": "payment issue - double deduction",
+        "keywords": ["double payment", "charged twice", "double deduction"],
+        "solution": "If you were charged twice, don't worry—duplicate payments are automatically refunded within 2–5 business days.",
+        "escalate": true
+    },
+
+    {
+        "issue": "internet issue - slow speed",
+        "keywords": ["slow internet", "internet slow", "wifi slow", "slow speed"],
+        "solution": "Please restart your router and keep it powered off for 10 seconds before switching it on again. Also ensure no heavy downloads are running.",
+        "escalate": false
+    },
+    {
+        "issue": "internet issue - no connection",
+        "keywords": ["no internet", "no connection", "wifi not working", "router not working"],
+        "solution": "Please check if all cables are securely connected and if your router's WAN light is stable. If the WAN light is red or blinking, please contact support.",
+        "escalate": true
+    },
+    {
+        "issue": "internet issue - frequent disconnects",
+        "keywords": ["disconnect", "connection drops", "internet keeps disconnecting"],
+        "solution": "Frequent disconnections can be due to poor signal or line issues. Restart your router and place it at a central location away from obstacles.",
+        "escalate": true
+    },
+
+    {
+        "issue": "order issue - delayed delivery",
+        "keywords": ["late delivery", "order delayed", "delay", "not delivered"],
+        "solution": "Your order might be delayed due to logistics or weather conditions. You can track the updated delivery date in the 'My Orders' section.",
+        "escalate": false
+    },
+    {
+        "issue": "order issue - wrong item",
+        "keywords": ["wrong item", "incorrect item", "received something else"],
+        "solution": "We're sorry for the inconvenience. Please request a replacement or return from the 'My Orders' page. It's a quick and easy process.",
+        "escalate": false
+    },
+    {
+        "issue": "order issue - cancellation",
+        "keywords": ["cancel order", "order cancellation"],
+        "solution": "You can cancel the order from the 'My Orders' section if it has not yet been shipped.",
+        "escalate": false
+    },
+
+    {
+        "issue": "app issue - app crashing",
+        "keywords": ["app crash", "app not working", "app closing", "app freezes"],
+        "solution": "Try clearing the app cache and restarting the application. Ensure your app is updated to the latest version.",
+        "excalate": false
+    },
+    {
+        "issue": "app issue - can't update app",
+        "keywords": ["app update", "cannot update", "update issue"],
+        "solution": "Please ensure your device has enough storage. Try clearing Play Store/App Store cache and attempt the update again.",
+        "escalate": false
+    },
+
+    {
+        "issue": "account issue - update details",
+        "keywords": ["change email", "change phone number", "update profile", "update account"],
+        "solution": "You can update your profile details from the Account Settings page. For security reasons, you may be asked to verify using OTP.",
+        "escalate": false
+    },
+    {
+        "issue": "account issue - delete account",
+        "keywords": ["delete account", "remove account"],
+        "solution": "We're sorry to see you go. You can request account deletion from the Privacy Settings page. This action is permanent.",
+        "escalate": true
+    },
+
+    {
+        "issue": "technical issue - device compatibility",
+        "keywords": ["device not supported", "device incompatible", "compatibility issue"],
+        "solution": "Your device may not meet the minimum system requirements. Please check if your OS version is up to date.",
+        "escalate": false
+    },
+    {
+        "issue": "technical issue - server down",
+        "keywords": ["server down", "service down", "not loading", "maintenance"],
+        "solution": "The service might be temporarily unavailable due to maintenance. Please try again after a few minutes.",
+        "escalate": true
+    }
+]
